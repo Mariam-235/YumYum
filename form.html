@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style/ss.css">
+    <script src="script/myscript.js"></script>
+</head>
+<body>
+    <img src="images/menu.png" width="30px" onclick="openMenu();">
+    <div id="sideMenu">
+    <ul>
+        <div id="menu"></div>
+        <ul>
+        <li><a href="#" class="closeBtn" onclick="closeMenu();">&times;</a></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="form.html">Register</a></li>
+        <li><a href="Recipes.html">Recipes</a></li>
+        <li><a href="ContactUs.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        </ul>
+        </div>
+        <div id="header">Register</div>   
+   <h1 style="font-size: 40px;">Fill out this form:</h1> 
+   <div id="myDiv">
+        <h3 style="text-align: center; font-size: 30px;">Form Validation</h3>
+    <form onsubmit="return validation()" method="post" name="regForm">
+        <label>Full Name: *</label>
+        <input type="text" name="fullName" placeholder="Your full name" size="25">
+        <br><br>
+
+        <label>Email: *</label>
+        <input type="text" name="email" placeholder="example@email.com" size="25"/>
+        <br/><br/>
+
+        <label>Password: *</label>
+       <input type="password" name="password" placeholder="Your password" size="25" onkeyup="checkPasswordStrength(this.value)"/>
+       <div id="passwordStrength"></div>
+       <br/><br/>
+
+        <label>Age: </label>
+        <input type="text" name="age" placeholder="Your age" size="25"/>
+        <br/><br/>
+        
+        <label>Mobile: </label>
+        <input type="tel" name="mobile" placeholder="Your mobile" size="25"/>
+        <br/><br/>
+
+        <div align="center">
+        <input type="submit" name="submit" value="Submit" />
+        <input type="reset" name="clear" value="Cancel" onclick="clear2();" />
+        </div>
+    </form>
+    </div>
+</body>
+</html>

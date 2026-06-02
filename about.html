@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <link rel="stylesheet" href="style/ss.css">
+    <script src="script/myscript.js" ></script>
+</head>
+<body>
+    <img src="images/menu.png" width="30px" onclick="openMenu();">
+    <div id="sideMenu">
+    <ul>
+        <li><a href="#" class="closeBtn" onclick="closeMenu();">&times;</a></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="form.html">Register</a></li>
+        <li><a href="Recipes.html">Recipes</a></li>
+        <li><a href="ContactUs.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+    <div id="header">About</div>
+    <button onclick="myFunction()">DARK MODE</button>
+    <p style="font-size: 24px;">Cooking is more than just preparing meals 👩🏻‍🍳 </p>
+    <p style="font-size: 24px;">It’s about creativity, passion, and sharing flavors with those around us. We hope these recipes inspire you to try new dishes, experiment with ingredients, and enjoy the process of cooking.</p>
+    <p style="font-size: 24px;">We are a group of young girls who have come together to create and share these delicious recipes. Our passion for cooking has inspired us to experiment with different ingredients and flavors, and we’re excited to share our favorite dishes with you. We hope our recipes bring joy to your kitchen and inspire you to try new meals.</p>
+    <div style="text-align: center; margin-top: 40px;">
+  <h1 style="font-size: 40px;">Rate your experience ✨</h1>
+
+  <div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin-top: 20px;">
+    <label style="font-size: 24px;">Bad</label>
+    <input type="range" name="range" min="1" max="5" style="width: 300px;">
+    <label style="font-size: 24px;">Good</label> 
+   
+  </div>
+   <div id="myDiv">
+   <input type="submit" name="submit" value="Submit"/>
+   </div>
+</div>
+</body>
+</html>
